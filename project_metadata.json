@@ -1,0 +1,43 @@
+{
+    "project": "AI-Powered Customer Churn Prediction and Intelligent Decision Support Platform",
+    "organization_context": "IntelliServe India",
+    "target": "Churned",
+    "excluded_predictors": [
+        "Churned",
+        "Customer_ID",
+        "Previous_Churn_Risk_Score"
+    ],
+    "predictor_columns": [
+        "Age",
+        "Region",
+        "Tenure_Months",
+        "Plan_Type",
+        "Monthly_Spend_INR",
+        "Transactions_90D",
+        "App_Sessions_30D",
+        "Days_Since_Last_Activity",
+        "Support_Tickets_90D",
+        "Avg_Resolution_Hours",
+        "Payment_Failures_90D",
+        "Satisfaction_Score",
+        "Discount_Usage_Pct",
+        "AutoPay_Enabled",
+        "Contract_Type"
+    ],
+    "selected_candidate_model": "Logistic Regression",
+    "selected_threshold": 0.2,
+    "risk_bands": {
+        "low_risk": "< 0.2",
+        "medium_risk": "0.2 to < 0.6",
+        "high_risk": ">= 0.6"
+    },
+    "final_test_metrics": {
+        "Accuracy": 0.8272727272727273,
+        "Precision": 0.36619718309859156,
+        "Recall": 0.45614035087719296,
+        "F1": 0.40625,
+        "ROC-AUC": 0.7800375612660895,
+        "PR-AUC": 0.44218653003445774
+    },
+    "random_state": 42
+}

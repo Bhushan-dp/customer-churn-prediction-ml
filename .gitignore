@@ -1,0 +1,22 @@
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sensitive files
+.env
+.streamlit/secrets.toml
+
+# Customer-level data - do not publish
+*.csv
+*.xlsx
+
+# Temporary files
+*.log
+.DS_Store
+
