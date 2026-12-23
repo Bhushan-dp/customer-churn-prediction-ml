@@ -8,7 +8,17 @@ The application analyses customer behaviour, transaction activity, service inter
 
 The main objective is to help businesses identify potentially at-risk customers and prioritise appropriate retention activities.
 
-## 2. Project Objectives
+## 2. Dataset Information
+
+The project uses a customer churn dataset containing approximately 2,200 records and 18 original columns.
+
+For data privacy and responsible data-handling practices, the original dataset (Client Data Set for Student Project Workbook.xlsx) is not included in this public GitHub repository.
+
+To execute the Google Colab notebook, upload your authorised project dataset separately when prompted.
+
+The notebook includes dataset validation checks to verify the expected column names and data structure before proceeding with the machine learning workflow.
+
+## 3. Project Objectives
 
 - Analyse customer churn patterns using exploratory data analysis.
 - Perform data preprocessing and feature engineering.
@@ -18,7 +28,7 @@ The main objective is to help businesses identify potentially at-risk customers 
 - Provide rule-based retention recommendation prompts.
 - Develop an interactive application using Streamlit.
 
-## 3. Technologies Used
+## 4. Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -31,7 +41,7 @@ The main objective is to help businesses identify potentially at-risk customers 
 | Joblib | Model persistence |
 | Streamlit | Interactive web application |
 
-## 4. Machine Learning Workflow
+## 5. Machine Learning Workflow
 
 1. Business problem identification
 2. Dataset understanding and quality assessment
@@ -45,7 +55,7 @@ The main objective is to help businesses identify potentially at-risk customers 
 10. Retention recommendation design
 11. Streamlit application development
 
-## 5. Machine Learning Models
+## 6. Machine Learning Models
 
 The following classification algorithms were considered:
 
@@ -55,7 +65,7 @@ The following classification algorithms were considered:
 
 Logistic Regression was selected for the current application, considering its interpretability and suitability for the decision-support prototype.
 
-## 6. Model Evaluation Results
+## 7. Model Evaluation Results
 
 The current application metadata reports the following results:
 
@@ -70,7 +80,7 @@ The current application metadata reports the following results:
 
 The evaluation highlights the importance of considering precision, recall and class imbalance rather than relying only on accuracy.
 
-## 7. Customer Risk Classification
+## 8. Customer Risk Classification
 
 The application categorises predicted churn probability into three risk levels:
 
@@ -80,7 +90,7 @@ The application categorises predicted churn probability into three risk levels:
 
 The binary churn prediction threshold and risk-band boundaries serve different purposes.
 
-## 8. Application Features
+## 9. Application Features
 
 - Upload customer data for prediction.
 - Generate customer churn probabilities.
@@ -89,7 +99,7 @@ The binary churn prediction threshold and risk-band boundaries serve different p
 - Identify potentially high-risk customers.
 - Display rule-based retention recommendation prompts.
 
-## 9. Installation and Execution
+## 10. Installation and Execution
 
 ### Clone the repository
 
@@ -122,7 +132,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## 10. Project Limitations
+## 11. Project Limitations
 
 This project is an academic machine learning prototype and has not been validated through a live business deployment.
 
@@ -130,7 +140,7 @@ The predictions are estimates, not confirmed future customer behaviour. Retentio
 
 The dataset does not contain the date information needed to establish a precise future churn prediction horizon. Further temporal validation and business testing would be required before production use.
 
-## 11. Future Enhancements
+## 12. Future Enhancements
 
 - Integrate the application with a live customer database.
 - Improve model performance through additional experimentation.
@@ -139,7 +149,7 @@ The dataset does not contain the date information needed to establish a precise 
 - Conduct further fairness and robustness testing.
 - Evaluate retention recommendations through controlled business experiments.
 
-## 12. Author
+## 13. Author
 
 **Bhushan D. Pudke**
 
